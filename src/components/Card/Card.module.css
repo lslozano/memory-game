@@ -1,0 +1,33 @@
+.cardContainer {
+  width: auto;
+  max-width: 350px;
+  background-color: #4a8149;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  align-items: center;
+}
+
+.cardImage {
+  width: 30%;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.cardImage img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.cardName {
+  margin-top: 8px;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: white;
+}

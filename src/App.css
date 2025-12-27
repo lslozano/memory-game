@@ -1,0 +1,13 @@
+.mainArea {
+  padding: 16px;
+}
+
+.mainArea h1 {
+  margin-bottom: 16px;
+}
+
+.cardsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
